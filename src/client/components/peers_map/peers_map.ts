@@ -48,7 +48,7 @@ export class PeersMap {
         if (this.destroyed) return;
         this.map = leaflet.map(this.element).setView([20, 0], 2);
         this.map.setMinZoom(2);
-        leaflet.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+        leaflet.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png?key=cb1_5lvq_1_ae7e6b39e5dbaac47438ecbc', {
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
         }).addTo(this.map);
     }
